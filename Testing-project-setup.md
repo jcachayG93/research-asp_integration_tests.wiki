@@ -38,7 +38,7 @@
 
 ```
 
-2. Expose the Program.cs class in the project being tested
+## 2. Expose the Program.cs class in the project being tested
 In **ExampleApi/Program.cs, at the end**
 ```
 public partial class Program
