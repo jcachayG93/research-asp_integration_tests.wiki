@@ -8,7 +8,7 @@ This class will provide features needed by the tests.
 **More advanced features to be added later in this Wiki**
 
 **in ExampleApi.e2e.tests /TestCommon/IntegrationTestsBase.cs**
-```
+```csharp
  
 public abstract class IntegrationTestsBase : IDisposable
 {
