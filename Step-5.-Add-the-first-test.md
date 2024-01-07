@@ -28,3 +28,7 @@ public class ApplicationControllerTests : IntegrationTestsBase
 ```
 Run the test, it should pass **(IT WOTRKS IN MY MACHINE!)**
 
+Look, what is happening here, is both the API and the Test are running in process. This offers many advantages:
+1. We can use Breakpoints.
+2. We can run the tests in a deployment Pipeline
+
