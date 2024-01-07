@@ -6,7 +6,15 @@ Integration tests, on the other hand, are used to test parts of the system toget
 
 In this example:
 1. We will add a way to get a service instance from the DI Container.
-2. We will add a test that creates an order, and then uses the **AppDbContext** (from the DI Container) to assert a Shipment was created.
+2. We will add a test that creates an order, and then uses the **IRepostory** (from the DI Container) to assert a Shipment was created.
+
+This way, the integration tests will cover:
+1. The Controller
+2. The Create Order feature
+3. The Integration service that Creates a Shipment when an order is created
+4. The Repository
+
+But, it is excluding everything related to read, so, in this example, we are "Slicing" the system to test a part of it.
 
 ## Add a method to get services
 
