@@ -13,4 +13,4 @@ This is a step-by-step tutorial on how to create Integration and end-to-end test
 3. Delete the ExampleApi.e2e.tests.csproj project
 4. Rewrite all the code following the steps on this wiki.
 
-Do the final challenge.
+Do the final challenge found in Step 8.
