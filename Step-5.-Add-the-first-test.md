@@ -42,4 +42,7 @@ with the same key: "Sequential" (or anything you want, what matters is that is t
 
 We must run this sequentially because, in most cases, we will reset the database before each test.
 
-
+```
+[Collection("Sequential")]
+public class ApplicationControllerTests : IntegrationTestsBase
+```
