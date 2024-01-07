@@ -35,7 +35,7 @@ Look, what is happening here, is both the API and the Test are running in proces
 
 Pay attention to the following:
 
-##All Integration tests run sequentially.
+## All Integration tests run sequentially.
 
 This forces all tests to run sequentially. XUnit runs all tests in a single collection sequentially, so we will decorate all integration tests
 with the same key: "Sequential" (or anything you want, what matters is that is the same value for all tests)
