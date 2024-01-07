@@ -42,7 +42,14 @@ with the same key: "Sequential" (or anything you want, what matters is that is t
 
 We must run this sequentially because, in most cases, we will reset the database before each test.
 
-```
+```csharp
 [Collection("Sequential")]
 public class ApplicationControllerTests : IntegrationTestsBase
+```
+
+## Test can be turned on/off
+As explained in the previous section.
+```csharp
+[Fact(Skip = IntegrationTestsBase.SKIP_INTEGRATION_TESTS)]
+    public async Task CanPing()
 ```
