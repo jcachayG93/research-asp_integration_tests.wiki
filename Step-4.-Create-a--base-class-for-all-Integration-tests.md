@@ -5,6 +5,8 @@ This class will provide features needed by the tests.
 - Implements IDisposable so I can perform cleaning actions when a test ends.
 - Provides a constant we can use to Enable/Disable all integration tests in a single place.
 
+**More advanced features to be added later in this Wiki**
+
 **in ExampleApi.e2e.tests /TestCommon/IntegrationTestsBase.cs**
 ```
  
