@@ -1,7 +1,7 @@
 This class will provide features needed by the tests.
 
 - Creates an instance of the CustomApplicationFactory.
-- Creates and exposes an instance of HttpClient configured to talk with the system under test (the ExampleApi)
+- Creates and exposes an instance of HttpClient configured to talk with the system under test (the ExampleApi running in process)
 - Implements IDisposable so I can perform cleaning actions when a test ends.
 - Provides a constant we can use to Enable/Disable all integration tests in a single place.
 
