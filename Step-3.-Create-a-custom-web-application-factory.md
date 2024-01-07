@@ -1,7 +1,7 @@
 You could just use the WebApplicationFactory<TProgram> directly but having a custom implementation allows for more powerful features.
 
 **In ExampleApi.e2e.tests /TestCommon/CustomApplicationFactory.cs**
-```
+```csharp
 public class CustomApplicationFactory
 : WebApplicationFactory<Program>
 {
