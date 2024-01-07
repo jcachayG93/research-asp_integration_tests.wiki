@@ -32,7 +32,8 @@ public abstract class IntegrationTestsBase : IDisposable
      * This is a mechanism to easily skip/run integration tests.
      * To Skip, COMMENT the first line, UNCOMMENT the second one.
      * To Run, UNCOMMENT the first line, COMMENT the second one.
-     * If you look at the tests, they have the Fact attribute like this: [Fact(Skip = IntegrationTestsBase.SKIP_INTEGRATION_TESTS)]
+     * If you look at the tests, they have the Fact attribute like this: 
+     * [Fact(Skip = IntegrationTestsBase.SKIP_INTEGRATION_TESTS)]
      */
     public const string? SKIP_INTEGRATION_TESTS = null;
     //public const string? SKIP_INTEGRATION_TESTS = "Integration tests are off.";
