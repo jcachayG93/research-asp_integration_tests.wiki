@@ -14,7 +14,7 @@ This way, the integration tests will cover:
 3. The Integration service that Creates a Shipment when an order is created
 4. The Repository
 
-But, it is excluding everything related to read, so, in this example, we are "Slicing" the system to test a part of it.
+But, it is excluding everything related to reading, so, in this example, we are "Slicing" the system to test a part of it.
 
 ## Add a method to get services
 
