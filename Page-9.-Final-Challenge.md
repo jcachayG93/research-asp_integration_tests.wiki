@@ -1,0 +1,1 @@
+Add a test to verify that when you delete an Order, the Shipment is also deleted.
