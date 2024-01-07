@@ -73,9 +73,15 @@ public class CustomApplicationFactory
 ## 4. Create an Integration tests base class
 This class will provide features needed by the tests.
 
+- Creates an instance of the CustomApplicationFactory.
+- Creates and exposes an instance of HttpClient configured to talk with the system under test (the ExampleApi)
+- Implements IDisposable so I can perform cleaning actions when a test ends.
+- Provides a constant we can use to Enable/Disable all integration tests in a single place.
+
 **in ExampleApi.e2e.tests /TestCommon/IntegrationTestsBase.cs**
 ```
- public abstract class IntegrationTestsBase : IDisposable
+ 
+public abstract class IntegrationTestsBase : IDisposable
 {
     /*
      * This is a mechanism to easily skip/run integration tests.
@@ -88,9 +94,14 @@ This class will provide features needed by the tests.
 
     private readonly CustomApplicationFactory _applicationFactory;
 
+    public HttpClient Client { get; }
+
     protected IntegrationTestsBase()
     {
         _applicationFactory = new CustomApplicationFactory();
+
+        Client = _applicationFactory.CreateClient();
+        
     }
     
     public void Dispose()
