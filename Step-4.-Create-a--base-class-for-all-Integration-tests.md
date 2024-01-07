@@ -1,4 +1,4 @@
-This class will provide features needed by the tests.
+This class will provide features needed for the tests.
 
 - Creates an instance of the CustomApplicationFactory.
 - Creates and exposes an instance of HttpClient configured to talk with the system under test (the ExampleApi running in process)
@@ -40,3 +40,5 @@ public abstract class IntegrationTestsBase : IDisposable
     }
 }
 ```
+
+
