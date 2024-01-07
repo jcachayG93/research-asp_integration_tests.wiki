@@ -30,5 +30,16 @@ Run the test, it should pass **(IT WOTRKS IN MY MACHINE!)**
 
 Look, what is happening here, is both the API and the Test are running in process. This offers many advantages:
 1. We can use Breakpoints.
-2. We can run the tests in a deployment Pipeline
+2. Run fast with the IDE Test runner.
+2. We can run the tests in a deployment Pipeline, but in case you use a real database for testing as I do, you will need to provide access to that database within the Pipeline.
+
+Pay attention to the following:
+
+##All Integration tests run sequentially.
+
+This forces all tests to run sequentially. XUnit runs all tests in a single collection sequentially, so we will decorate all integration tests
+with the same key: "Sequential" (or anything you want, what matters is that is the same value for all tests)
+
+We must run this sequentially because, in most cases, we will reset the database before each test.
+
 
