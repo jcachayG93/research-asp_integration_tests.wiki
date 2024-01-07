@@ -4,6 +4,9 @@ Technologies:
 1. Net 8
 2. Asp.Net Core Api
 
+Sources:
+[Documentation from Microsoft](https://learn.microsoft.com/en-us/aspnet/core/test/integration-tests?view=aspnetcore-8.0)
+
 Getting the most of this tutorial.
 1. Clone the repo.
 2. Run the tests.
