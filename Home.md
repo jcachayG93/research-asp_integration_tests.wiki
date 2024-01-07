@@ -1,8 +1,8 @@
-This is a step by step tutorial on how to create Integration and end-to-end tests in Asp.Net Core
+This is a step-by-step tutorial on how to create Integration and end-to-end tests in Asp.Net Core
 
 ## Technologies:
 1. Net 8
-2. Asp.Net Core Api
+2. Asp.Net Core API
 
 ## Sources:
 [Documentation from Microsoft](https://learn.microsoft.com/en-us/aspnet/core/test/integration-tests?view=aspnetcore-8.0)
