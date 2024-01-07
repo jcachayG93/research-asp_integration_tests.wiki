@@ -8,7 +8,7 @@ In this example:
 1. We will add a way to get a service instance from the DI Container.
 2. We will add a test that creates an order, and then uses the **AppDbContext** (from the DI Container) to assert a Shipment was created.
 
-# Add a method to get services
+## Add a method to get services
 
 **In ExampleApi.e2d.test.cspoj /TestCommon/IntegrationTestsBase.cs**
 Add the GetService method as in the example below
@@ -58,4 +58,39 @@ public abstract class IntegrationTestsBase : IDisposable
         // In a real project, here I would drop or delete the database (so each test can start with a clean instance)
     }
 }
+```
+
+## Add a new test
+
+```csharp
+[Fact(Skip = IntegrationTestsBase.SKIP_INTEGRATION_TESTS)]
+    public async Task WhenYouCreateAnOrder_ItAlsoCreatesAShipment()
+    {
+        // ************ ARRANGE ************
+
+        var ep = "api/create-order";
+
+        var payload = new CreateOrderCommand
+        {
+            OrderId = Guid.NewGuid()
+        };
+
+        // ************ ACT ****************
+
+        var response = await Client.PostAsJsonAsync(ep, payload);
+        
+        // ************ ASSERT *************
+        
+        Assert.True(response.IsSuccessStatusCode);
+
+        // Get the Repository so we can check if the Shipment was created in the database
+
+        using var scope = GetService(out IRepository repository);
+
+        var ordersFromDatabase = repository!.GetAll<Shipment>().ToArray();
+        
+        Assert.Equal(1, ordersFromDatabase.Length);
+
+        Assert.Contains(ordersFromDatabase, x => x.ForOrderId == payload.OrderId);
+    }
 ```
