@@ -1,9 +1,10 @@
 ## 1. Add a new project
-1. Add a new Unit Test project with XUnit type
-2. Add this package:
+1. Add a new Unit Test project with XUnit type (ExampleApi.e2e.tests.csproj)
+2. Add a reference to the project being tested: ExampleApi.csproj
+3. Add this package:
 > Microsoft.AspNetCore.Mvc.Testing
 
-**ExampleApi.e2e.Tests.csproj**
+**This is how the ExampleApi.e2e.Tests.csproj file looks after following the steps above.**
 ```
 <Project Sdk="Microsoft.NET.Sdk">
 
@@ -46,3 +47,25 @@ public partial class Program
 ```
 
 This exposes the Program (which in Net 8 uses Top Level Statements) as a class so we can use it in the test project.
+
+## 3. Create a Custom Application Factory
+You could just use the WebApplicationFactory<TProgram> directly but having a custom implementation allows for more powerful features.
+
+**In ExampleApi.e2e.tests /TestCommon/CustomApplicationFactory.cs**
+```
+public class CustomApplicationFactory
+: WebApplicationFactory<Program>
+{
+    protected override void ConfigureWebHost(IWebHostBuilder builder)
+    {
+        // This is were we can do more advanced things like:
+        /*
+         * Get services from the DI Container
+         * Set environments
+         * Set environment variables
+         * Etc.
+         */
+        base.ConfigureWebHost(builder);
+    }
+}
+```
