@@ -4,7 +4,7 @@
 > Microsoft.AspNetCore.Mvc.Testing
 
 **This is how the ExampleApi.e2e.Tests.csproj file looks after following the steps above.**
-```
+```csharp
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
