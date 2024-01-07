@@ -26,4 +26,5 @@ public class ApplicationControllerTests : IntegrationTestsBase
     }
 }
 ```
-Run the test **IT WOTRKS IN MY MACHINE!**
+Run the test, it should pass **(IT WOTRKS IN MY MACHINE!)**
+
