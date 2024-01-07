@@ -1,4 +1,4 @@
-To get a sense on how this works, lets add a simple test
+To get a sense of how this works, let's add a simple test
 
 **In ExampleApi.e2e.tests.csproj /Controllers/ApplicationControllerTests.cs**
 ```csharp
